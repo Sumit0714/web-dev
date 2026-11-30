@@ -1,4 +1,5 @@
-const BASE = 'http://localhost:5000/api';
+// const BASE = 'http://localhost:5000/api';
+const BASE = import.meta.env.VITE_API_URL || 'https://web-dev-a53t.onrender.com/api';
 
 export async function api(path, { method = 'GET', body } = {}, retry = true) {
   const token = localStorage.getItem('accessToken');
